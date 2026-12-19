@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0941-valid-mountain-array](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0941-valid-mountain-array) |
 | [1184-distance-between-bus-stops](https://github.com/jahnavi0207/leetcode-solutions/tree/master/1184-distance-between-bus-stops) |
 | [1450-number-of-students-doing-homework-at-a-given-time](https://github.com/jahnavi0207/leetcode-solutions/tree/master/1450-number-of-students-doing-homework-at-a-given-time) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/jahnavi0207/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2057-smallest-index-with-equal-value](https://github.com/jahnavi0207/leetcode-solutions/tree/master/2057-smallest-index-with-equal-value) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/jahnavi0207/leetcode-solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2643-row-with-maximum-ones](https://github.com/jahnavi0207/leetcode-solutions/tree/master/2643-row-with-maximum-ones) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0202-happy-number) |
 | [0344-reverse-string](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/jahnavi0207/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/jahnavi0207/leetcode-solutions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Binary Search
 |  |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0067-add-binary](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0067-add-binary) |
 | [0344-reverse-string](https://github.com/jahnavi0207/leetcode-solutions/tree/master/0344-reverse-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/jahnavi0207/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2785-sort-vowels-in-a-string](https://github.com/jahnavi0207/leetcode-solutions/tree/master/2785-sort-vowels-in-a-string) |
 ## Quicksort
 |  |
